@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "RNPostsSearch",
+    "slug": "rn-posts-search",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": ["android", "ios", "web"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.example.rnpostssearch",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.rnpostssearch"
+    },
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

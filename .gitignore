@@ -1,0 +1,54 @@
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+expo-env.d.ts
+
+# Build outputs
+dist/
+build/
+web-build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Metro cache
+.metro-cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Expo web
+web/.expo/
+
+# Debug
+*.log
+
+# Optional: local assets cache
+assets/.cache/
